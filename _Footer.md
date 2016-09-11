@@ -1,1 +1,1 @@
-For more information please see:
+For more information please see: http://www.seanmegley.com
